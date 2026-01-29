@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3-Year Aalima Course Registration Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI','Noto Nastaliq Urdu',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    padding:20px;
+}
+
+.form-container{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.form-header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.form-header h1{
+    color:#2a5298;
+    margin-bottom:10px;
+}
+
+.form-header h2{
+    color:#555;
+}
+
+.form-section{
+    background:#f0f8f0;
+    border:1px solid #d4e8d4;
+    border-radius:8px;
+    padding:20px;
+    margin-bottom:25px;
+}
+
+.form-section h3{
+    text-align:center;
+    color:#2a5298;
+    margin-bottom:20px;
+    border-bottom:1px solid #c8e0c8;
+    padding-bottom:10px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+.label-english{
+    display:block;
+    direction:ltr;
+    text-align:left;
+    font-size:0.9rem;
+    color:#555;
+    font-weight:600;
+    margin-bottom:4px;
+}
+
+.label-urdu{
+    display:block;
+    direction:rtl;
+    text-align:right;
+    font-family:'Noto Nastaliq Urdu',serif;
+    font-size:1rem;
+    color:#1e3c72;
+    font-weight:600;
+    margin-bottom:4px;
+}
+
+input,textarea,select{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:1rem;
+}
+
+textarea{
+    height:100px;
+}
+
+.required::after{
+    content:" *";
+    color:red;
+}
+
+.file-upload input{
+    border:2px dashed #ccc;
+    cursor:pointer;
+}
+
+.file-info{
+    font-size:.85rem;
+    margin-top:5px;
+}
+
+.payment-note{
+    background:#e7f3ff;
+    border:1px solid #b3d9ff;
+    padding:10px;
+    margin-bottom:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.mobile-number{
+    text-align:center;
+    font-size:1.2rem;
+    font-weight:bold;
+    color:#1e3c72;
+    margin-bottom:10px;
+}
+
+.radio-group{
+    display:flex;
+    gap:30px;
+    direction:ltr;
+}
+
+.radio-option{
+    display:flex;
+    gap:6px;
+    align-items:center;
+}
+
+.agreement-box{
+    background:#fff8e1;
+    border:1px solid #ffd54f;
+    padding:20px;
+    border-radius:8px;
+}
+
+.agreement-text{
+    font-family:'Noto Nastaliq Urdu',serif;
+    margin-bottom:15px;
+    line-height:1.9;
+}
+
+.agreement-checkbox{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    direction:ltr;
+}
+
+.submit-btn{
+    width:100%;
+    background:#2a5298;
+    color:#fff;
+    border:none;
+    padding:14px;
+    font-size:1.1rem;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.submit-btn:hover{
+    background:#1e3c72;
+}
+
+.success-message{
+    display:none;
+    background:#d4edda;
+    padding:15px;
+    margin-top:20px;
+    text-align:center;
+    border-radius:5px;
+}
+
+/* Checkbox size styling */
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    transform: scale(0.9);
+}
+
+/* Time option styling */
+.time-option-group {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.time-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    direction: ltr;
+}
+
+.time-option:last-child {
+    margin-bottom: 0;
+}
+
+.time-option label {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Aadhar card upload styling */
+.aadhar-upload-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.aadhar-column {
+    flex: 1;
+}
+
+.time-label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #1e3c72;
+}
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+<div class="form-header">
+<h1>3-سالہ عالمہ کورس رجسٹریشن فارم<br>3-Year Aalima Course Registration Form</h1>
+<h2>زیرِ نگرانی ای-دارالعلوم الاسلامیہ دیوبند<br>Under the Supervision of E-Darul Uloom Islamia Deoband</h2>
+</div>
+
+<form id="registrationForm" action="submit_form.php" method="POST" enctype="multipart/form-data">
+
+<!-- Student Information -->
+<div class="form-section">
+<h3>Student Basic Information<br>طالبہ کی بنیادی معلومات</h3>
+
+<div class="form-group">
+<label class="label-english required">Student Name</label>
+<input type="text" name="student_name_en" placeholder="Enter student name" required>
+
+<label class="label-urdu required">طالبہ کا نام</label>
+<input type="text" name="student_name_ur" placeholder="طالبہ کا نام درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">Father's Name</label>
+<input type="text" name="father_name_en" placeholder="Enter father's name" required>
+
+<label class="label-urdu required">والد کا نام</label>
+<input type="text" name="father_name_ur" placeholder="والد کا نام درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">State</label>
+<input type="text" name="state_en" placeholder="Enter state" required>
+
+<label class="label-urdu required">ریاست</label>
+<input type="text" name="state_ur" placeholder="ریاست درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">Country</label>
+<input type="text" name="country_en" placeholder="Enter country" required>
+
+<label class="label-urdu required">ملک</label>
+<input type="text" name="country_ur" placeholder="ملک درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">Village</label>
+<input type="text" name="village_en" placeholder="Enter village" required>
+
+<label class="label-urdu required">گاؤں</label>
+<input type="text" name="village_ur" placeholder="گاؤں درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">District</label>
+<input type="text" name="district_en" placeholder="Enter district" required>
+
+<label class="label-urdu required">ضلع</label>
+<input type="text" name="district_ur" placeholder="ضلع درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">Pin Code</label>
+<input type="text" name="pincode_en" placeholder="Enter pin code" required>
+<!-- Urdu label removed as requested -->
+</div>
+
+<div class="form-group">
+<label class="label-english required">Date of Birth</label>
+<input type="date" name="dob" required>
+</div>
+</div>
+
+<!-- Contact -->
+<div class="form-section">
+<h3>Contact Information<br>رابطے کی معلومات</h3>
+
+<div class="form-group">
+<label class="label-english required">Guardian Mobile Number</label>
+<input type="tel" name="guardian_mobile_en" placeholder="Enter guardian mobile number" required>
+
+<label class="label-urdu required">سرپرست کا موبائل نمبر</label>
+<input type="tel" name="guardian_mobile_ur" placeholder="سرپرست کا موبائل نمبر درج کریں" required>
+</div>
+
+<div class="form-group">
+<label class="label-english required">Mobile Number for Classes</label>
+<input type="tel" name="class_mobile_en" placeholder="Enter mobile number for classes" required>
+
+<label class="label-urdu required">موبائل نمبر برائے تعلیم</label>
+<input type="tel" name="class_mobile_ur" placeholder="تعلیم کے لیے موبائل نمبر درج کریں" required>
+</div>
+</div>
+
+<!-- Documents -->
+<div class="form-section">
+<h3>Document Upload<br>دستاویزات اپلوڈ کریں</h3>
+
+<div class="form-group">
+<label class="label-english required">Student Aadhar Card</label>
+<div class="aadhar-upload-row">
+    <div class="aadhar-column">
+        <label class="label-english" style="font-size: 0.85rem;">Front Side</label>
+        <input type="file" name="aadhar_front" required>
+    </div>
+    <div class="aadhar-column">
+        <label class="label-english" style="font-size: 0.85rem;">Back Side</label>
+        <input type="file" name="aadhar_back" required>
+    </div>
+</div>
+</div>
+
+<div class="form-group">
+<label class="label-english required">Guardian Photograph</label>
+<label class="label-urdu required">سرپرست کی تصویر</label>
+<input type="file" name="guardian_photo" required>
+</div>
+
+<div class="form-group">
+<div class="payment-note">
+رقم اس نمبر پر ارسال فرما کر اسکرین شارٹ اپلوڈ کریں<br>
+Send payment to this number and upload screenshot
+</div>
+<div class="mobile-number">80077866773</div>
+
+<label class="label-english required">Payment Receipt</label>
+<label class="label-urdu required">رقم کی رسید</label>
+<input type="file" name="payment_receipt" required>
+</div>
+</div>
+
+<!-- Education -->
+<div class="form-section">
+<h3>Educational Information<br>تعلیمی معلومات</h3>
+
+<div class="form-group">
+<label class="label-english required">Current Occupation / مصروفیت</label>
+<input type="text" name="current_occupation_en" placeholder="Enter current occupation">
+
+<label class="label-urdu required">موجودہ مصروفیت</label>
+<input type="text" name="current_occupation_ur" placeholder="موجودہ مصروفیت درج کریں">
+</div>
+
+<div class="form-group">
+<label class="label-english required">Educational Qualification</label>
+<textarea name="education_en" placeholder="Enter educational qualification" required></textarea>
+
+<label class="label-urdu required">تعلیمی قابلیت</label>
+<textarea name="education_ur" placeholder="اپنی تعلیمی قابلیت درج کریں" required></textarea>
+</div>
+
+<div class="form-group">
+<label class="label-english">Preferred Class Time<br>تعلیمی وقت کا انتخاب کریں</label>
+<div class="time-option-group">
+    <div class="time-option">
+        <input type="radio" name="class_time" id="time1" value="5:00 PM to 7:00 PM">
+        <label for="time1">
+            <div class="time-label">5:00 PM to 7:00 PM</div>
+            <div style="font-family: 'Noto Nastaliq Urdu', serif; font-size: 0.9rem; margin-top: 2px;">
+                پانچ بجے شام سے سات بجے شام تک
+            </div>
+        </label>
+    </div>
+    <div class="time-option">
+        <input type="radio" name="class_time" id="time2" value="7:30 PM to 9:00 PM">
+        <label for="time2">
+            <div class="time-label">7:30 PM to 9:00 PM</div>
+            <div style="font-family: 'Noto Nastaliq Urdu', serif; font-size: 0.9rem; margin-top: 2px;">
+                ساڑھے سات بجے شام سے نو بجے شام تک
+            </div>
+        </label>
+    </div>
+</div>
+</div>
+</div>
+
+<!-- Agreement -->
+<div class="form-section">
+<h3>Agreement<br>اقرار نامہ</h3>
+
+<div class="agreement-box">
+<div class="agreement-text">
+میں ”ای دار العلوم کے عالمہ پروگرام“ میں داخلہ لینا چاہتی ہوں اور ادارے کے تمام اصول و ضوابط کی مکمل پابندی کروں گی۔
+</div>
+
+<div class="agreement-checkbox">
+<input type="checkbox" required>
+<label>
+<span class="label-english">I agree to all terms</span>
+<span class="label-urdu">میں تمام شرائط سے متفق ہوں</span>
+</label>
+</div>
+</div>
+</div>
+
+<button type="submit" class="submit-btn">
+Submit Form | فارم جمع کریں
+</button>
+
+</form>
+
+<div class="success-message" id="successMessage">
+Form submitted successfully<br>
+فارم کامیابی سے جمع ہوگیا
+</div>
+
+</div>
+
+<script>
+document.getElementById('registrationForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    
+    // Collect form data
+    const formData = new FormData(this);
+    
+    // Submit via AJAX
+    fetch(this.action, {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('successMessage').style.display='block';
+        document.getElementById('registrationForm').reset();
+        
+        // Scroll to success message
+        document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+    })
+    .catch(error => {
+        console.error('Error:', error);
+        alert('فارم جمع کرتے وقت خرابی پیش آئی۔ براہ کرم دوبارہ کوشش کریں۔');
+    });
+});
+</script>
+
+</body>
+</html>
